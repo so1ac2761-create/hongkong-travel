@@ -129,3 +129,10 @@ html{scroll-padding-top:calc(var(--mobile-bar) + 8px)!important}
 body:not(.v43ready) #v43fallback{display:block;padding:6px 12px;top:0;z-index:200}#v43fallback summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;font-weight:700;gap:10px}#v43fallback summary::-webkit-details-marker{display:none}#v43fallback .fallbacklinks{display:flex;flex-direction:column;gap:5px;padding-bottom:8px}#v43fallback .fallbacklinks a{min-height:44px;box-sizing:border-box}
 }
 @media screen and (min-width:761px){#v43fallback summary{display:none}#v43fallback .fallbacklinks{display:flex;flex-wrap:wrap;gap:6px}#v43fallback details:not([open])>.fallbacklinks{display:flex}}
+
+/* Unified schedule date selectors */
+.planner #planOverview{grid-template-columns:repeat(6,minmax(135px,1fr));align-items:start}
+.planner #planOverview .dayhead{display:block;width:100%;min-height:44px;padding:8px 4px;border:1px solid #dedede;border-radius:10px;background:#fafafa;color:#151515;font-size:15px;white-space:nowrap;cursor:pointer}
+.planner #planOverview .dayhead.active{background:#e9e9e9;border-color:#929292;font-weight:800}
+.planner #planOverview .dayhead:focus-visible{outline:2px solid #555;outline-offset:2px}
+@media(max-width:760px){.planner #planOverview{grid-template-columns:repeat(6,minmax(135px,1fr))}}
